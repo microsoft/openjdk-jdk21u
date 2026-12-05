@@ -34,6 +34,7 @@ active-patches:
   - ms-patches/reserved-stack-area
   - ms-patches/win-aarch64-TestTrampoline
   - ms-patches/stack-limit-fix
+  - ms-patches/win-aarch64-maxstack
 
 
 ## Upstreamed Patches
